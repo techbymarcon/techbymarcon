@@ -1,5 +1,5 @@
 {
- "key": "c178ef2d",
+ "key": "dc983c2e",
  "stars": 4,
  "contributions": 483,
  "repos": 6,
@@ -133,9 +133,13 @@
    {
     "c": 0,
     "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
     "today": true
    },
-   null,
    null
   ]
  ],
